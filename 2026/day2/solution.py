@@ -21,9 +21,6 @@ def total_steps():
     print("Total distance:", total_distance)
 
 
-total_steps()
-
-
 #part 2
 def max_distance():
     remaining = Counter(text)
@@ -48,3 +45,6 @@ def max_distance():
         current_pos = best_pos
 
     print("Maximum distance:", total_distance)
+
+total_steps()
+max_distance()
